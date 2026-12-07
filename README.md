@@ -23,6 +23,11 @@ Hi, I'm Dominic Grimley. I am a programmer/software engineer from the UK. Apart 
 - 💬 Ask me about anything , Would love to answer as soon as possible.
 - 📫 How to reach me: email me at dgrimley2001@gmail.com
 
+**Certificates**
+<a href="https://www.boot.dev/certificates/0f335805-3dad-4913-890c-5383bfd0dba5">
+  <img src="https://api.boot.dev/v1/static/certificate/0f335805-3dad-4913-890c-5383bfd0dba5" alt="Boot.dev Introduction to Python Course certificate" width="450" />
+</a>
+
 **Languages and Tools:**
 
 <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png"></code>
